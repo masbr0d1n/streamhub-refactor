@@ -1,0 +1,22 @@
+# StreamHub Refactored
+# Python dependencies
+
+# Core dependencies
+pyzmq>=25.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.1
+pytest-asyncio>=0.21.0
+pytest-timeout>=2.1.0
+
+# Code quality
+pytest-flakes>=2.3.0
+pytest-isort>=3.0.0
+
+# Optional: For advanced logging
+# python-json-logger>=2.0.0
+
+# Optional: For monitoring
+# psutil>=5.9.0
